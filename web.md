@@ -87,6 +87,11 @@ are facts; the reviewer still decides what's slop.
 - **Motion**: transitions ≤ 200 ms on color/opacity/transform, listed by
   name (never `transition: all`); everything inside
   `@media (prefers-reduced-motion: no-preference)` (#63).
+  Slop: Lottie or particles looping without saying anything, counters
+  that count up on every load, parallax on working content, and a new
+  animation library for what CSS already does. An animated
+  illustration plays once, celebrates something the user did, and has
+  a still version under reduced motion.
 - **System surfaces**: `color-scheme: light dark` on `:root`,
   `::selection`, `caret-color` and `accent-color` from the palette (#62).
 - **Icons**: one SVG set (Lucide, Heroicons, Phosphor…) at one stroke

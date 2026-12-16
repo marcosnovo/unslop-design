@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.14.3 — 2026-12-16
+
+- `web.md`: motion slop named — decorative Lottie or particle loops,
+  count-up-on-load counters, parallax on working content, and adding an
+  animation library for what CSS does. Animated illustrations play once,
+  mark a user action and have a still reduced-motion version.
+
 ## 1.14.2 — 2026-11-17
 
 - `slop-scan.py`: a `box-shadow` in an inline `style="…"` no longer runs
